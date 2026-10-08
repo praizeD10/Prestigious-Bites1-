@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="prestigious bites logo.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=shopping_cart" />
+    <title>Order | PrestigiousBites & Foods</title>
+
+    <link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="prestigious bites logo.jpg" alt="PrestigiousBites & Foods"></a>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="home.html#about">About Us</a>
+            <a href="home.html#contact">Contact Us</a>
+        </nav>
+
+        <div class="cart-btn" id="cartBtn">
+            <i id="cart-icon" class="material-icons">shopping_cart</i>
+            <span id="cart-count" class="cart-count">0</span>
+        </div>
+    </header>
+
+    <main class="menu-page">
+        <div class="menu-heading">
+            <p>PRESTIGIOUS BITES & FOODS</p>
+            <h1>Our Menu</h1>
+            <span></span>
+            <h3>Made with care, served with love.</h3>
+        </div>
+
+        <div class="categories">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="cakes">Cakes</button>
+            <button class="category-btn" data-category="Foods">Foods</button>
+            <button class="category-btn" data-category="soups">Soups</button>
+            <button class="category-btn" data-category="small chops">Small Chops</button>
+        </div>
+
+        <section class="products" >
+            <div class="product-card" data-category="Foods">
+                <img src="foods/rice and vegetable.jpg" alt="Rice and vegetable food">
+                <div class="product-info">
+                    <h2 class="item-title">Rice and Vegetable</h2>
+                    <p class="item-price">₦8,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="cakes">
+                <img src="cakes/butter cream cake.jpg" alt="Chocolate Cake">
+                <div class="product-info">
+                    <h2 class="item-title">Butter Cream Cake</h2>
+                    <p class="item-price">₦12,000</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="soups">
+                <img src="soup/assorted vegetables.jpg" alt="Egusi Soup">
+                <div class="product-info">
+                    <h2 class="item-title">Assorted vegetables</h2>
+                    <p class="item-price">₦10,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="cakes">
+                <img src="cakes/creamy cupcakes.jfif" alt="Creamy Cup cakes">
+                <div class="product-info">
+                    <h2 class="item-title">Creamy cupcakes</h2>
+                    <p class="item-price">₦4,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="small chops">
+                <img src="small chops/banana bread.jpg" alt="Small Chops">
+                <div class="product-info">
+                    <h2 class="item-title">Banana Bread</h2>
+                    <p class="item-price">₦4,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="cakes">
+                <img src="cakes/Bento cakes.jpg" alt="Bento Cake">
+                <div class="product-info">
+                    <h2 class="item-title">Bento Cakes</h2>
+                    <p class="item-price">₦12,000</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="soups">
+                <img src="soup/soup bowls1.jpg" alt="Bowl of Soup">
+                <div class="product-info">
+                    <h2 class="item-title">Assorted Soup</h2>
+                    <p class="item-price">₦10,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="Foods">
+                <img src="foods/special pasta.jpg" alt="Special pasta">
+                <div class="product-info">
+                    <h2 class="item-title">Special pasta</h2>
+                    <p class="item-price">₦8,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="small chops">
+                <img src="small chops/chin chin.jpg" alt="Small Chops">
+                <div class="product-info">
+                    <h2 class="item-title">Chin Chin</h2>
+                    <p class="item-price">₦4,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="cakes">
+                <img src="cakes/custom cakes1.jpg" alt="3 step cakes">
+                <div class="product-info">
+                    <h2 class="item-title">3 step cake</h2>
+                    <p class="item-price">₦30,000</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="cakes">
+                <img src="cakes/cake slices.jpg" alt="Bento Cake">
+                <div class="product-info">
+                    <h2 class="item-title">Cake Slices</h2>
+                    <p class="item-price">₦12,000</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="Foods">
+                <img src="foods/coconut rice.jpg" alt="Special pasta">
+                <div class="product-info">
+                    <h2 class="item-title">Coconut Rice</h2>
+                    <p class="item-price">₦8,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="small chops">
+                <img src="small chops/meat pie.jpg" alt="Meat Pie">
+                <div class="product-info">
+                    <h2 class="item-title">Meat Pie</h2>
+                    <p class="item-price">₦2,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="small chops">
+                <img src="small chops/puff puff.jpg" alt="Puff Puff">
+                <div class="product-info">
+                    <h2 class="item-title">Puff Puff</h2>
+                    <p class="item-price">₦200</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="cakes">
+                <img src="cakes/cupcakes.jpg" alt="Cup cakes">
+                <div class="product-info">
+                    <h2 class="item-title">Cup cakes</h2>
+                    <p class="item-price">₦2000</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="small chops">
+                <img src="small chops/Pasteries.jpeg" alt="Pasteries">
+                <div class="product-info">
+                    <h2 class="item-title">Pasteries</h2>
+                    <p class="item-price">₦4,500</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <!-- <div class="cart-box">
+                <img src="foods/rice and vegetable.jpg" alt="Rice and vegetable food">
+                <div class="cart-details">
+                    <h2 class="cart-item-title">Rice and Vegetable</h2>
+                    <p class="item-price">₦8,500</p>
+                    <div class="item-quantity">
+                        <button class="decrease-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="increase-btn">+</button>
+                    </div>
+                </div> 
+                
+                <i class="material-icons">delete</i>
+                
+            </div>
+        </div> -->
+
+        <div class="cart-bottom">
+            <div class="total">
+                <div class="total-title">Total</div>
+                <div class="total-amount">₦0</div>
+            </div>
+
+            <button class="checkout-btn">
+                Place Order Now!
+            </button>
+        </div>
+    </div>
+
+    <script src="order.js"></script>
+</body>
+</html>
