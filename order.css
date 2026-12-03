@@ -182,8 +182,11 @@ body {
     overflow-y: auto;
     background: var(--white);
     box-shadow: -5px 0 25px rgba(0, 0, 0, 0.15);
-    transition: transform 0.3s ease;
+    transition: right 0.3s ease;
     z-index: 100;
+}
+.cart-panel.active {
+    right: 0;
 }
 
 .cart-box{
@@ -307,6 +310,181 @@ body {
     font-weight: 700;
     cursor: pointer;
 }
+
+.checkout-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(0, 41, 31, 0.72);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s ease;
+}
+.checkout-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+.checkout-modal {
+    position: relative;
+    width: min(760px, 100%);
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 38px 42px 42px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+}
+.close-checkout {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    border: none;
+    background: transparent;
+    color: #7a746b;
+    font-size: 30px;
+    cursor: pointer;
+}
+.checkout-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+.checkout-heading span {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+.checkout-heading h2 {
+    color: var(--green);
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    margin: 5px 0 4px;
+}
+.checkout-heading p {
+    color: #777;
+    font-size: 14px;
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.full-width {
+    grid-column: 1 / -1;
+}
+.form-field label {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+}
+.form-field label span {
+    color: #999;
+    font-weight: 400;
+}
+.form-field input,
+.form-field textarea,
+.form-field select {
+    width: 100%;
+    border: 1px solid #ddd5c7;
+    border-radius: 6px;
+    background: #fff;
+    color: var(--text);
+    font: inherit;
+    font-size: 14px;
+    outline: none;
+    padding: 12px 13px;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+.form-field textarea {
+    resize: vertical;
+}
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(200, 155, 74, 0.12);
+}
+.checkout-summary {
+    margin-top: 22px;
+    border: 1px solid #e8e0d2;
+    border-radius: 8px;
+    padding: 18px;
+    background: #fcfaf6;
+}
+.summary-heading,
+.summary-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.summary-heading h3 {
+    color: var(--green);
+    font-size: 16px;
+}
+.summary-heading span {
+    color: #888;
+    font-size: 12px;
+}
+.checkout-items {
+    max-height: 110px;
+    overflow-y: auto;
+    margin: 12px 0;
+}
+.checkout-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee7da;
+    font-size: 13px;
+}
+.checkout-item:last-child {
+    border-bottom: none;
+}
+.checkout-item span:first-child {
+    color: #575248;
+}
+.checkout-item strong {
+    white-space: nowrap;
+}
+.summary-total {
+    border-top: 1px solid #ddd5c7;
+    padding-top: 12px;
+    color: var(--green);
+}
+.summary-total strong {
+    font-size: 19px;
+}
+.place-order-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    margin-top: 18px;
+    border: none;
+    border-radius: 6px;
+    background: var(--green);
+    color: white;
+    padding: 15px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+.place-order-btn span {
+    color: var(--gold);
+    font-size: 20px;
+}
 @media (max-width: 700px) {
     .navbar {
         height: 75px;
@@ -345,5 +523,24 @@ body {
     }
     .cart-panel {
         width: 100%;
+    }
+    .checkout-overlay {
+        align-items: flex-end;
+        padding: 0;
+    }
+    .checkout-modal {
+        width: 100%;
+        max-height: 92vh;
+        border-radius: 16px 16px 0 0;
+        padding: 32px 20px 24px;
+    }
+    .checkout-heading h2 {
+        font-size: 27px;
+    }
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .full-width {
+        grid-column: auto;
     }
 }

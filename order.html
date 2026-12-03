@@ -201,22 +201,7 @@
         </div>
 
         <div class="cart-items" id="cartItems">
-            <!-- <div class="cart-box">
-                <img src="foods/rice and vegetable.jpg" alt="Rice and vegetable food">
-                <div class="cart-details">
-                    <h2 class="cart-item-title">Rice and Vegetable</h2>
-                    <p class="item-price">₦8,500</p>
-                    <div class="item-quantity">
-                        <button class="decrease-btn">-</button>
-                        <span class="quantity">1</span>
-                        <button class="increase-btn">+</button>
-                    </div>
-                </div> 
-                
-                <i class="material-icons">delete</i>
-                
-            </div>
-        </div> -->
+        </div>
 
         <div class="cart-bottom">
             <div class="total">
@@ -228,6 +213,74 @@
                 Place Order Now!
             </button>
         </div>
+    </div>
+
+    <div class="checkout-overlay" id="checkoutOverlay" >
+        <section class="checkout-modal" role="dialog">
+            <button class="close-checkout" id="closeCheckout" type="button">&times;</button>
+
+            <div class="checkout-heading">
+                <span>ORDER DETAILS</span>
+                <h2 id="checkoutTitle">Complete your checkout</h2>
+                <p>Tell us where and when to deliver your order.</p>
+            </div>
+
+            <form class="checkout-form" id="checkoutForm">
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="buyerName">Full name</label>
+                        <input type="text" id="buyerName" name="buyerName" placeholder="Enter your full name" autocomplete="name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="buyerPhone">Phone number</label>
+                        <input type="tel" id="buyerPhone" name="buyerPhone" placeholder="e.g. 08012345678" autocomplete="tel" pattern="[0-9 +()-]{7,20}" required>
+                    </div>
+
+                    <div class="form-field full-width">
+                        <label for="deliveryAddress">Delivery address</label>
+                        <textarea id="deliveryAddress" name="deliveryAddress" rows="3" placeholder="Enter your complete delivery address" autocomplete="street-address" required></textarea>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="deliveryDate">Delivery date</label>
+                        <input type="date" id="deliveryDate" name="deliveryDate" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="deliveryTime">Preferred time</label>
+                        <select id="deliveryTime" name="deliveryTime" required>
+                            <option value="">Select a time</option>
+                            <option value="Morning (8am - 12pm)">Morning (8am - 12pm)</option>
+                            <option value="Afternoon (12pm - 4pm)">Afternoon (12pm - 4pm)</option>
+                            <option value="Evening (4pm - 8pm)">Evening (4pm - 8pm)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field full-width">
+                        <label for="orderNote">Order note <span>(optional)</span></label>
+                        <textarea id="orderNote" name="orderNote" rows="2" placeholder="Any special instructions?"></textarea>
+                    </div>
+                </div>
+
+                <div class="checkout-summary">
+                    <div class="summary-heading">
+                        <h3>Your order</h3>
+                        <span id="summaryCount">0 items</span>
+                    </div>
+                    <div id="checkoutItems" class="checkout-items"></div>
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <strong id="checkoutTotal">₦0</strong>
+                    </div>
+                </div>
+
+                <button class="place-order-btn" type="submit">
+                    Send Order on WhatsApp
+                    <span aria-hidden="true">→</span>
+                </button>
+            </form>
+        </section>
     </div>
 
     <script src="order.js"></script>
